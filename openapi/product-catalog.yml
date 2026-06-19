@@ -519,7 +519,7 @@ components:
       type: object
       required:
         - id
-        - addedAt
+        - createdAt
         - name
         - brand
         - slug
@@ -537,7 +537,7 @@ components:
         id:
           type: string
           example: "fcc2897f-70a8-4c87-a4d0-26a4e0bb36dc"
-        addedAt:
+        createdAt:
           type: string
           format: date-time
           example: "2024-04-04T00:12:45Z"
@@ -781,7 +781,7 @@ components:
       type: object
       required:
         - id
-        - addedAt
+        - createdAt
         - name
         - brand
         - slug
@@ -799,7 +799,7 @@ components:
         id:
           type: string
           example: "fcc2897f-70a8-4c87-a4d0-26a4e0bb36dc"
-        addedAt:
+        createdAt:
           type: string
           format: date-time
           example: "2024-04-04T00:12:45Z"
